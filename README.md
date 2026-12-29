@@ -14,7 +14,7 @@ All on one laptop (NVIDIA RTX 5050 Laptop graphics, 1920x1080), in the opening v
 | With this fix | about 78 |
 | With this fix, plugged in, Windows Power mode on Best performance | about 93 to 95 |
 
-The last step up comes from the Windows setting, not from the fix. The longest test was about 11 minutes over two battles, with no crash. That was an earlier build with the same speed-up. The exact file here has only had short runs, each a minute or less of battle, also with no crash. One was a mid-sized sandbox battle on a second map, with about 8,500 men. It averaged about 105 frames per second, but we have no "before" number for that one.
+The last step up comes from the Windows setting, not from the fix. The longest test was about 11 minutes over two battles, with no crash. That was an earlier build with the same speed-up. The exact file here has only had short runs, each about a minute of battle or less, also with no crash. One was a mid-sized sandbox battle on a second map, with about 8,500 men. It averaged about 105 frames per second, but we have no "before" number for that one.
 
 ## Not tested
 
