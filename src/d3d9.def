@@ -1,0 +1,14 @@
+LIBRARY d3d9.dll
+EXPORTS
+  Direct3DCreate9=my_Direct3DCreate9@4
+  Direct3DCreate9Ex=my_Direct3DCreate9Ex@8
+  D3DPERF_BeginEvent=my_BeginEvent@8
+  D3DPERF_EndEvent=my_EndEvent@0
+  D3DPERF_SetMarker=my_SetMarker@8
+  D3DPERF_GetStatus=my_GetStatus@0
+  D3DPERF_SetOptions=my_SetOptions@4
+  D3DPERF_QueryRepeatFrame=my_QueryRepeatFrame@0
+  D3DPERF_SetRegion=my_SetRegion@8
+  Direct3DShaderValidatorCreate9=my_Validator@0
+  DebugSetMute=my_DebugSetMute@0
+  DebugSetLevel=my_DebugSetLevel@0
