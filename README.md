@@ -14,14 +14,15 @@ All on one laptop (NVIDIA RTX 5050 Laptop graphics, 1920x1080), in the opening v
 | With this fix | about 78 |
 | With this fix, plugged in, Windows Power mode on Best performance | about 93 to 95 |
 
-The last step up comes from the Windows setting, not from the fix. The longest test was about 11 minutes over two battles, with no crash. That was an earlier build with the same speed-up. The exact file here has had one battle of about 30 seconds, also with no crash.
+The last step up comes from the Windows setting, not from the fix. The longest test was about 11 minutes over two battles, with no crash. That was an earlier build with the same speed-up. The exact file here has only had short runs, each a minute or less of battle, also with no crash. One was a mid-sized sandbox battle on a second map, with about 8,500 men. It averaged about 105 frames per second, but we have no "before" number for that one.
 
 ## Not tested
 
 - Any other computer, or AMD or Intel graphics
 - Any game version other than 1.6100
 - Multiplayer. Please don't use it there: nobody has checked that players stay in step.
-- Long campaigns and most mods
+- Very large battles (corps or army size)
+- Long sessions with this exact file, long campaigns and most mods
 
 **Not for the Steam edition.** That edition is described on its forum as 64-bit, and this file is 32-bit.
 
