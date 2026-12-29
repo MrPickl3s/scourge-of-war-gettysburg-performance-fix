@@ -1,6 +1,8 @@
-# Scourge of War: Gettysburg tree speed-up
+# Scourge of War: Gettysburg performance fix
 
-Makes the original Matrix Games edition of Scourge of War: Gettysburg (version 1.6100) run much faster with every tree showing. It is one file, `d3d9.dll`, that you put in the game folder.
+A fix for low FPS and slow, laggy battles in the original Matrix Games edition of Scourge of War: Gettysburg, version 1.6100. On our test laptop, one battle went from about 13 to about 78 frames per second with every tree showing.
+
+It is one file, `d3d9.dll`, that you put in the game folder. Delete it and the game is back to how it was.
 
 This is an unofficial fan project. It isn't made, approved or supported by NorbSoftDev, Matrix Games or Slitherine. The game's licence says you may not modify its code, and this changes that code in memory while the game runs, so decide for yourself whether to use it. It comes with no guarantee.
 
@@ -28,10 +30,11 @@ The last step up comes from the Windows setting, not from the fix. The longest t
 
 ## Install
 
-1. Close the game.
-2. Open the game folder, the one that holds `SOWGB.exe`.
-3. If there is already a `d3d9.dll` there, stop. It belongs to another add-on, and the two can't be used together.
-4. Copy this `d3d9.dll` into the folder and start the game.
+1. Click [`d3d9.dll`](d3d9.dll) in the file list above, then the download button (**Download raw file**).
+2. Close the game.
+3. Open the game folder, the one that holds `SOWGB.exe`.
+4. If there is already a `d3d9.dll` there, stop. It belongs to another add-on, and the two can't be used together.
+5. Copy the `d3d9.dll` you downloaded into the folder and start the game.
 
 Nothing new appears on screen. The game should just run faster in battles with a lot of trees.
 
